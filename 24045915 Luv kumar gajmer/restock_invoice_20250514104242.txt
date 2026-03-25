@@ -1,0 +1,8 @@
+==== Restock Invoice ====
+Vendor: MamaVanja
+Date: 2025-05-14 10:42:42
+
+Restocked Items:
+Product: Shampoo, Brand: Men, Quantity: 150, Cost Price: 200.0 INR
+
+Total Cost: 30000.0 INR
